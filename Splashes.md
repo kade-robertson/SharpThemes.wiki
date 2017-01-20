@@ -1,4 +1,4 @@
-There are three main objects related to Splashes in **SharpSplashes**:
+There are two main objects related to Splashes in **SharpSplashes**:
  - `SplashGroup`
  - `Splash`
 
